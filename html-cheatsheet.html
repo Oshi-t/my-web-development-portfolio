@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Cheat Sheet | My Web Development Portfolio</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">T</span> My Web Development Portfolio</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="html-cheatsheet.html">HTML</a><a href="css-cheatsheet.html">CSS</a><a href="javascript-cheatsheet.html">JavaScript</a></nav></header>
+  <main class="cheat-main">
+    <div class="page-intro"><p class="eyebrow">01 / STRUCTURE</p><h1>HTML <span>Cheat Sheet</span></h1><p>HTML (HyperText Markup Language) gives a webpage its structure. These elements are common building blocks used to organize content.</p><div class="search-wrap"><input class="filter-input" type="search" placeholder="Search HTML elements..." aria-label="Search HTML elements"><span>⌕</span></div></div>
+    <section class="learning-intro" aria-label="Introduction to this cheat sheet">
+      <div class="learning-icon">&lt;/&gt;</div>
+      <div><p class="learning-label">A NOTE BEFORE YOU START</p><p class="learning-copy">HTML is the starting point for building a webpage. I use these notes to remember what common elements do and how they fit together. Try reading each explanation, then study the example snippet.</p><p class="learning-goal"><strong>What you will practise:</strong> Structure a page with headings, text, links, images and semantic sections.</p></div>
+      <span class="item-count">18 QUICK REFERENCES</span>
+    </section>
+    <div class="cheat-grid">
+      <article class="cheat-item"><span class="number">01</span><h2>&lt;!DOCTYPE html&gt;</h2><p>Declares that the document uses HTML5.</p><code>&lt;!DOCTYPE html&gt;</code></article>
+      <article class="cheat-item"><span class="number">02</span><h2>&lt;html&gt;</h2><p>The root element that contains the whole HTML document.</p><code>&lt;html lang="en"&gt;...&lt;/html&gt;</code></article>
+      <article class="cheat-item"><span class="number">03</span><h2>&lt;head&gt;</h2><p>Contains page information, metadata and links to resources.</p><code>&lt;head&gt;...&lt;/head&gt;</code></article>
+      <article class="cheat-item"><span class="number">04</span><h2>&lt;title&gt;</h2><p>Sets the title shown in the browser tab.</p><code>&lt;title&gt;My Page&lt;/title&gt;</code></article>
+      <article class="cheat-item"><span class="number">05</span><h2>&lt;meta&gt;</h2><p>Provides metadata such as character encoding and viewport settings.</p><code>&lt;meta charset="UTF-8"&gt;</code></article>
+      <article class="cheat-item"><span class="number">06</span><h2>&lt;body&gt;</h2><p>Contains the visible content of the webpage.</p><code>&lt;body&gt;Content&lt;/body&gt;</code></article>
+      <article class="cheat-item"><span class="number">07</span><h2>&lt;h1&gt; to &lt;h6&gt;</h2><p>Create headings from the most important to the least important.</p><code>&lt;h1&gt;Main heading&lt;/h1&gt;</code></article>
+      <article class="cheat-item"><span class="number">08</span><h2>&lt;p&gt;</h2><p>Defines a paragraph of text.</p><code>&lt;p&gt;A paragraph.&lt;/p&gt;</code></article>
+      <article class="cheat-item"><span class="number">09</span><h2>&lt;a&gt;</h2><p>Creates a hyperlink to another page or location.</p><code>&lt;a href="about.html"&gt;About&lt;/a&gt;</code></article>
+      <article class="cheat-item"><span class="number">10</span><h2>&lt;img&gt;</h2><p>Embeds an image. The alt attribute describes it for accessibility.</p><code>&lt;img src="photo.jpg" alt="Photo"&gt;</code></article>
+      <article class="cheat-item"><span class="number">11</span><h2>&lt;ul&gt; and &lt;ol&gt;</h2><p>Create unordered (bulleted) and ordered (numbered) lists.</p><code>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</code></article>
+      <article class="cheat-item"><span class="number">12</span><h2>&lt;li&gt;</h2><p>Defines one item inside a list.</p><code>&lt;li&gt;First item&lt;/li&gt;</code></article>
+      <article class="cheat-item"><span class="number">13</span><h2>&lt;div&gt;</h2><p>A general block container used to group content.</p><code>&lt;div class="card"&gt;...&lt;/div&gt;</code></article>
+      <article class="cheat-item"><span class="number">14</span><h2>&lt;span&gt;</h2><p>An inline container used to style a small part of text.</p><code>&lt;span&gt;Highlighted&lt;/span&gt;</code></article>
+      <article class="cheat-item"><span class="number">15</span><h2>&lt;strong&gt;</h2><p>Marks text as strongly important, usually displayed in bold.</p><code>&lt;strong&gt;Important&lt;/strong&gt;</code></article>
+      <article class="cheat-item"><span class="number">16</span><h2>&lt;em&gt;</h2><p>Emphasizes text, usually displayed in italics.</p><code>&lt;em&gt;Emphasized&lt;/em&gt;</code></article>
+      <article class="cheat-item"><span class="number">17</span><h2>&lt;section&gt;</h2><p>Groups related content into a thematic section.</p><code>&lt;section&gt;...&lt;/section&gt;</code></article>
+      <article class="cheat-item"><span class="number">18</span><h2>&lt;footer&gt;</h2><p>Defines footer information for a page or section.</p><code>&lt;footer&gt;Copyright&lt;/footer&gt;</code></article>
+    </div>
+    <p class="empty-message" hidden>No matching HTML elements found.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="footer-brand" href="index.html"><span class="brand-mark">T</span> My Web Development Portfolio</a>
+      <p>Learning, building and creating with HTML, CSS and JavaScript.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="html-cheatsheet.html">HTML</a>
+      <a href="css-cheatsheet.html">CSS</a>
+      <a href="javascript-cheatsheet.html">JavaScript</a>
+    </nav>
+    <div class="footer-bottom">
+      <span>© <span class="year"></span> My Web Development Portfolio</span>
+      <span>HTML reference · 18 items · Made with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </footer>
+</body>
+</html>

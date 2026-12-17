@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Cheat Sheet | My Web Development Portfolio</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">T</span> My Web Development Portfolio</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="html-cheatsheet.html">HTML</a><a href="css-cheatsheet.html">CSS</a><a class="active" href="javascript-cheatsheet.html">JavaScript</a></nav></header>
+  <main class="cheat-main">
+    <div class="page-intro"><p class="eyebrow">03 / INTERACTION</p><h1>JavaScript <span>Cheat Sheet</span></h1><p>JavaScript adds behaviour and interaction to webpages. These examples introduce useful language features and browser tools.</p><div class="search-wrap"><input class="filter-input" type="search" placeholder="Search JavaScript topics..." aria-label="Search JavaScript topics"><span>⌕</span></div></div>
+    <section class="learning-intro" aria-label="Introduction to this cheat sheet">
+      <div class="learning-icon">JS</div>
+      <div><p class="learning-label">A NOTE BEFORE YOU START</p><p class="learning-copy">JavaScript makes webpages respond to people. These notes cover variables, data, functions, decisions and browser interactions. Read the short descriptions and use each snippet to practise one concept at a time.</p><p class="learning-goal"><strong>What you will practise:</strong> Add behaviour with variables, functions, conditions, events and browser tools.</p></div>
+      <span class="item-count">18 QUICK REFERENCES</span>
+    </section>
+    <div class="cheat-grid">
+      <article class="cheat-item"><span class="number">01</span><h2>let</h2><p>Declares a block-scoped variable that can be reassigned.</p><code>let score = 10;</code></article>
+      <article class="cheat-item"><span class="number">02</span><h2>const</h2><p>Declares a block-scoped variable that cannot be reassigned.</p><code>const siteName = "My Web Development Portfolio";</code></article>
+      <article class="cheat-item"><span class="number">03</span><h2>var</h2><p>Declares a function-scoped variable (older syntax).</p><code>var total = 5;</code></article>
+      <article class="cheat-item"><span class="number">04</span><h2>String</h2><p>Stores text inside quotation marks or backticks.</p><code>const name = "Alex";</code></article>
+      <article class="cheat-item"><span class="number">05</span><h2>Number</h2><p>Represents numeric values, including integers and decimals.</p><code>const price = 12.99;</code></article>
+      <article class="cheat-item"><span class="number">06</span><h2>Boolean</h2><p>Represents either true or false.</p><code>const isReady = true;</code></article>
+      <article class="cheat-item"><span class="number">07</span><h2>Array</h2><p>Stores an ordered list of values.</p><code>const colors = ["red", "blue"];</code></article>
+      <article class="cheat-item"><span class="number">08</span><h2>Object</h2><p>Stores related data as key-value pairs.</p><code>const user = { name: "Alex" };</code></article>
+      <article class="cheat-item"><span class="number">09</span><h2>Function</h2><p>A reusable block of code that performs a task.</p><code>function greet() { return "Hi"; }</code></article>
+      <article class="cheat-item"><span class="number">10</span><h2>Arrow function</h2><p>A shorter way to write a function expression.</p><code>const add = (a, b) =&gt; a + b;</code></article>
+      <article class="cheat-item"><span class="number">11</span><h2>if / else</h2><p>Runs different code depending on a condition.</p><code>if (score &gt; 5) { ... } else { ... }</code></article>
+      <article class="cheat-item"><span class="number">12</span><h2>for loop</h2><p>Repeats code while a loop condition is true.</p><code>for (let i = 0; i &lt; 3; i++) { ... }</code></article>
+      <article class="cheat-item"><span class="number">13</span><h2>addEventListener()</h2><p>Runs a function when an event occurs on an element.</p><code>button.addEventListener("click", fn);</code></article>
+      <article class="cheat-item"><span class="number">14</span><h2>querySelector()</h2><p>Selects the first element matching a CSS selector.</p><code>document.querySelector(".card");</code></article>
+      <article class="cheat-item"><span class="number">15</span><h2>textContent</h2><p>Gets or changes the text inside an element.</p><code>title.textContent = "Welcome";</code></article>
+      <article class="cheat-item"><span class="number">16</span><h2>console.log()</h2><p>Prints a value in the browser developer console.</p><code>console.log("Hello");</code></article>
+      <article class="cheat-item"><span class="number">17</span><h2>Math.random()</h2><p>Returns a pseudo-random number from 0 up to (but not including) 1.</p><code>const number = Math.random();</code></article>
+      <article class="cheat-item"><span class="number">18</span><h2>JSON.stringify()</h2><p>Converts a JavaScript value into a JSON string.</p><code>JSON.stringify({ name: "Alex" });</code></article>
+    </div>
+    <p class="empty-message" hidden>No matching JavaScript topics found.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="footer-brand" href="index.html"><span class="brand-mark">T</span> My Web Development Portfolio</a>
+      <p>Learning, building and creating with HTML, CSS and JavaScript.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="html-cheatsheet.html">HTML</a>
+      <a href="css-cheatsheet.html">CSS</a>
+      <a href="javascript-cheatsheet.html">JavaScript</a>
+    </nav>
+    <div class="footer-bottom">
+      <span>© <span class="year"></span> My Web Development Portfolio</span>
+      <span>JavaScript reference · 18 items · Made with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </footer>
+</body>
+</html>
